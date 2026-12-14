@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "name": "Amazon EC2",
+    "description": "Virtual servers in the cloud"
+  },
+  {
+    "id": 2,
+    "name": "Amazon ECR",
+    "description": "Private registry for Docker images"
+  },
+  {
+    "id": 3,
+    "name": "Amazon ECS",
+    "description": "Runs and manages Docker containers"
+  },
+  {
+    "id": 4,
+    "name": "Amazon VPC",
+    "description": "Private network for AWS resources"
+  }
+]

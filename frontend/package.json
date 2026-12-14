@@ -1,0 +1,15 @@
+{
+  "name": "aws-frontend",
+  "version": "1.0.0",
+  "description": "Express frontend that sends form data to the Flask backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Abhinav Yadav",
+  "license": "ISC",
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^4.21.1"
+  }
+}

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AWS Deployment - Submit Form</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="card">
+    <h1>Submit Your Details</h1>
+    <p class="sub">Express frontend &rarr; Flask backend &rarr; MongoDB Atlas</p>
+
+    <% if (success) { %>
+      <div class="msg ok"><%= success %></div>
+    <% } %>
+    <% if (error) { %>
+      <div class="msg err"><%= error %></div>
+    <% } %>
+
+    <form action="/submit" method="POST">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" value="<%= name %>" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" value="<%= email %>" required>
+
+      <button type="submit">Submit</button>
+    </form>
+
+    <p class="link"><a href="/api">View /api data</a></p>
+  </div>
+</body>
+</html>
